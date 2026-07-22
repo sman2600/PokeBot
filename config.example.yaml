@@ -1,0 +1,30 @@
+# PokeBot watch list. Copy to config.yaml (gitignored) and edit.
+#
+# Global defaults applied to every watch unless overridden per-watch.
+defaults:
+  interval_s: 90        # seconds between polls for a given product
+  jitter_s: 20          # +/- random seconds added to each interval (be polite)
+  alert_on_restock: true    # alert when out-of-stock -> in-stock
+  alert_on_soldout: false   # also alert when in-stock -> out-of-stock
+
+# Each watch identifies ONE product at ONE retailer.
+#   retailer:  target | walmart | pokemoncenter
+#   id:        the retailer's product id
+#                - target:        tcin (digits in the URL, e.g. .../A-88099516 -> 88099516)
+#                - walmart:       item id (digits in /ip/<slug>/<id>)
+#                - pokemoncenter: full product URL (paste the whole page URL)
+#   label:     human-friendly name used in the alert
+#   interval_s / jitter_s: optional per-watch overrides
+watches:
+  - retailer: target
+    id: "88099516"
+    label: "Target — SV Elite Trainer Box (example)"
+
+  - retailer: walmart
+    id: "5194960461"
+    label: "Walmart — SV Elite Trainer Box (example)"
+
+  - retailer: pokemoncenter
+    id: "https://www.pokemoncenter.com/product/100-10269/example-product"
+    label: "Pokémon Center — example product"
+    interval_s: 120

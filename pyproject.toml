@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pokebot"
+version = "0.1.0"
+description = "Polite personal restock monitor for Pokémon products (Target, Walmart, Pokémon Center)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+    "requests>=2.31",
+    "urllib3<2",
+    "PyYAML>=6.0",
+    "python-dotenv>=1.0",
+    "tenacity>=8.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+pokebot = "pokebot.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pokebot*"]

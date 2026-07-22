@@ -1,0 +1,17 @@
+{
+  "data": {
+    "product": {
+      "tcin": "88099516",
+      "item": {
+        "product_description": { "title": "Pokémon TCG: Scarlet & Violet Elite Trainer Box" },
+        "fulfillment": {
+          "shipping_options": {
+            "availability_status": "IN_STOCK",
+            "available_to_promise_quantity": 42.0
+          }
+        }
+      },
+      "price": { "formatted_current_price": "$49.99", "current_retail": 49.99 }
+    }
+  }
+}

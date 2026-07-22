@@ -1,0 +1,6 @@
+requests>=2.31
+# macOS system Python ships LibreSSL; urllib3 v2 warns loudly there. Pin to v1.
+urllib3<2
+PyYAML>=6.0
+python-dotenv>=1.0
+tenacity>=8.2
